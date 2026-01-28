@@ -1,0 +1,33 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Healthcare Support</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Healthcare Support Portal</h1>
+
+<form id="supportForm">
+  <input type="text" placeholder="Full Name" required />
+  <input type="email" placeholder="Email" required />
+  <select>
+    <option>Patient Support</option>
+    <option>Volunteer Registration</option>
+    <option>General Query</option>
+  </select>
+  <textarea placeholder="Describe your request"></textarea>
+  <button type="submit">Submit</button>
+</form>
+
+<div id="chatbot">
+  <h3>Ask Our Assistant</h3>
+  <input id="userInput" placeholder="Ask a question..." />
+  <button onclick="chat()">Send</button>
+  <p id="botResponse"></p>
+</div>
+
+<script src="chatbot.js"></script>
+</body>
+</html>

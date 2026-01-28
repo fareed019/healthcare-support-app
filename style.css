@@ -1,0 +1,6 @@
+/* style.css */
+body { font-family: Arial; padding: 30px; }
+form, #chatbot { max-width: 400px; margin-bottom: 30px; }
+input, textarea, select, button {
+  width: 100%; margin: 5px 0; padding: 8px;
+}
